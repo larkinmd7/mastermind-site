@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MasterMind — Выбор версии</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0a0a; color: #fff; font-family: -apple-system, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  .container { text-align: center; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; letter-spacing: -0.03em; }
+  p { color: #888; margin-bottom: 2rem; }
+  .cards { display: flex; gap: 1rem; }
+  .card { background: #111; border: 1px solid #222; border-radius: 12px; padding: 2rem 2.5rem; text-decoration: none; color: #fff; transition: border-color 0.2s, transform 0.2s; }
+  .card:hover { border-color: #555; transform: translateY(-2px); }
+  .card .label { font-size: 0.75rem; color: #666; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+  .card .title { font-size: 1.25rem; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>MasterMind</h1>
+  <p>Три версии сайта</p>
+  <div class="cards">
+    <a href="/" class="card">
+      <div class="label">Версия</div>
+      <div class="title">1</div>
+    </a>
+    <a href="/v2/" class="card">
+      <div class="label">Версия</div>
+      <div class="title">2</div>
+    </a>
+    <a href="/v3/" class="card">
+      <div class="label">Версия</div>
+      <div class="title">3</div>
+    </a>
+  </div>
+</div>
+</body>
+</html>
